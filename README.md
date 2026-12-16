@@ -18,7 +18,7 @@
 
 所以我把**内部审阅和对外执笔分开**。审阅 Agent 查证据、找替代解释，作者决定哪些问题改变了科学结论。执笔 Agent 直接写清做法、观察和判断，把影响理解的条件放在结论旁边。每一轮修改都要让读者更容易看见这项研究的价值。
 
-Junchi Liao、Xiao Huang、Yucheng Liu、邓佳文（Jiawen Deng）和任福继（Fuji Ren）在预印本 [*Defensive Writing in GPT Models*](https://arxiv.org/abs/2610.11355v2) 中研究了类似现象。他们用 20 篇计算机科学论文中的 77 个段落测试改写，发现从 GPT-5.5 开始，受测 GPT 模型加入了更多原材料缺乏依据的限定语。提示中明确提到审稿人的关切时，这种倾向最明显。
+Junchi Liao、Xiao Huang、Yucheng Liu、Jiawen Deng 和 Fuji Ren在预印本 [*Defensive Writing in GPT Models*](https://arxiv.org/abs/2610.11355v2) 中研究了类似现象。他们用 20 篇计算机科学论文中的 77 个段落测试改写，发现从 GPT-5.5 开始，受测 GPT 模型加入了更多原材料缺乏依据的限定语。提示中明确提到审稿人的关切时，这种倾向最明显。
 
 ## 在自动化科研流程中的位置
 
