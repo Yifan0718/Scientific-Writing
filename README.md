@@ -1,6 +1,6 @@
 # 科研论文写作指南
 
-[下载写作指南](https://github.com/Yifan0718/Scientific-Writing/archive/refs/heads/main.zip)　·　[跳转到配套绘图工具](https://github.com/Yifan0718/Scientific-Plotting)　·　**[下载写作与绘图合集](https://github.com/Yifan0718/Scientific-Writing/releases/download/bundle/Research-Toolkit.zip)**
+**[下载写作指南](https://github.com/Yifan0718/Scientific-Writing/archive/refs/heads/main.zip)**　·　[跳转到配套绘图工具](https://github.com/Yifan0718/Scientific-Plotting)　·　**[下载写作与绘图合集](https://github.com/Yifan0718/Scientific-Writing/releases/download/bundle/Research-Toolkit.zip)**
 
 **Scientific-Writing 是为自动化科研 Agent 工作流设计的论文写作模块。** 它接收上游实验、理论分析和文献整理的结果，指导 Agent 从中提炼科学故事、组织证据、撰写和修改论文，并把图表任务交给绘图 Agent。
 
