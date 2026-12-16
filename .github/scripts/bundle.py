@@ -52,11 +52,15 @@ def heads():
     return refs
 
 
-def description(refs):
+def description(refs, *, local=False):
     rows = [f"- [{repo.split('/')[1]}](https://github.com/{repo}/tree/{sha}) · {sha}"
             for repo, sha in zip(REPOS, refs)]
-    return ("# Research Toolkit\n\n"
-            "写作与绘图可独立使用。请分别打开各目录的 README.md，按需选择章节和案例。\n\n"
+    writing, plotting = (f"{repo.split('/')[1]}/README.md" if local
+                          else f"https://github.com/{repo}" for repo in REPOS)
+    return ("# 科研论文写作与绘图\n\n"
+            "两个模块可独立接入自动化科研 Agent 工作流，也可以配合使用。\n\n"
+            f"- [Scientific-Writing]({writing}) 将研究材料组织成论文，向绘图 Agent 交付图表清单和证据。\n"
+            f"- [Scientific-Plotting]({plotting}) 根据论文与数据制作可编辑图件，向写作 Agent 返回成图、图注和正文引用。\n\n"
             "## 本包对应的两个版本\n\n" + "\n".join(rows) +
             "\n\n原创内容按 MIT OR Apache-2.0 双许可提供。第三方内容适用其上游条款，"
             "具体范围见各项目的许可和来源说明。\n")
@@ -74,7 +78,7 @@ def pack(folders, refs, output):
     """Normalize order, modes and timestamps without interpreting archived code."""
     count = 1
     with tempfile.TemporaryDirectory() as tmp, ZipFile(output, "x") as bundle:
-        bundle.writestr(entry("README.md"), description(refs).encode("utf-8"))
+        bundle.writestr(entry("README.md"), description(refs, local=True).encode("utf-8"))
         for repo, folder, sha in zip(REPOS, folders, refs):
             prefix = repo.split("/")[1] + "/"
             archive = Path(tmp) / "source.tar"
@@ -230,4 +234,3 @@ if __name__ == "__main__":
         main()
     except subprocess.CalledProcessError as exc:
         raise SystemExit(exc.stderr.decode("utf-8", errors="replace")[-1200:]) from None
-
