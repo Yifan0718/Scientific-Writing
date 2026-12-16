@@ -1,6 +1,6 @@
 # 科研论文写作指南
 
-[下载写作指南](https://github.com/Yifan0718/Scientific-Writing/archive/refs/heads/main.zip)　·　[下载绘图工具](https://github.com/Yifan0718/Scientific-Plotting/archive/refs/heads/main.zip)　·　**[下载写作与绘图合集](https://github.com/Yifan0718/Scientific-Writing/releases/download/bundle/Research-Toolkit.zip)**
+[下载写作指南](https://github.com/Yifan0718/Scientific-Writing/archive/refs/heads/main.zip)　·　[跳转到配套绘图工具](https://github.com/Yifan0718/Scientific-Plotting)　·　**[下载写作与绘图合集](https://github.com/Yifan0718/Scientific-Writing/releases/download/bundle/Research-Toolkit.zip)**
 
 面向计算机科学与人工智能方向的论文作者。十章指南覆盖选材、结构规划、英文写作、图文协作与审稿回复。可以直接阅读，也可以把相关章节交给 AI，配合自己的研究材料使用。
 
