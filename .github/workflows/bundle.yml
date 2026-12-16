@@ -1,0 +1,33 @@
+name: Research Toolkit
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: research-toolkit-bundle
+  cancel-in-progress: false
+
+jobs:
+  bundle:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.repository == 'Yifan0718/Scientific-Writing' ||
+       github.repository == 'Yifan0718/Scientific-Plotting')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Read this repository's packaging script
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: .github/scripts
+      - name: Publish only if the two main commits changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -B .github/scripts/bundle.py publish "$GITHUB_REPOSITORY"
