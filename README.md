@@ -84,4 +84,4 @@ Junchi Liao、Xiao Huang、Yucheng Liu、Jiawen Deng 和 Fuji Ren 在预印本 [
 
 ## 许可
 
-原创内容采用 [MIT](LICENSE-MIT) 或 [Apache-2.0](LICENSE-APACHE) 许可，使用者可任选其一。引文及其他第三方材料沿用各自上游条款。
+除另有标注外，原创内容采用 [NC-MIT 1.1](LICENSE) 许可，仅限非商业用途，商用须另购授权。引文及其他第三方材料沿用各自上游条款。
