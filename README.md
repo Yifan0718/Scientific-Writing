@@ -84,4 +84,4 @@ Junchi Liao、Xiao Huang、Yucheng Liu、Jiawen Deng 和 Fuji Ren 在预印本 [
 
 ## 许可
 
-除另有标注外，原创内容采用 [NC-MIT 1.1](LICENSE) 许可，仅限非商业用途，商用须另购授权。引文及其他第三方材料沿用各自上游条款。
+除另有标注外，原创内容采用 [MITNC-1.0（No Claude）](LICENSE) 许可。除 Anthropic 及第 2 条列明的其他排除方外，用户可按协议使用、修改和分发原创内容，包括用于商业目的。再分发时须保留版权及许可声明，并延续第 2 条的限制。引文及其他第三方材料沿用各自上游条款。

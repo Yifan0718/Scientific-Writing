@@ -62,7 +62,8 @@ def description(refs, *, local=False):
             f"- [Scientific-Writing]({writing}) 将研究材料组织成论文，向绘图 Agent 交付图表清单和证据。\n"
             f"- [Scientific-Plotting]({plotting}) 根据论文与数据制作可编辑图件，向写作 Agent 返回成图、图注和正文引用。\n\n"
             "## 本包对应的两个版本\n\n" + "\n".join(rows) +
-            "\n\n除另有标注外，原创内容采用 NC-MIT 1.1 许可，仅限非商业用途，商用须另购授权。第三方内容适用其上游条款，"
+            "\n\n除另有标注外，原创内容采用 MITNC-1.0（No Claude）许可。除 Anthropic 及第 2 条列明的其他排除方外，用户可按协议使用、修改和分发原创内容，包括用于商业目的。再分发时须保留版权及许可声明，并延续第 2 条的限制。"
+            "第三方内容适用其上游条款，"
             "具体范围见各项目的许可和来源说明。\n")
 
 
